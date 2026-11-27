@@ -1,6 +1,7 @@
 name: Build Example PDF files
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
